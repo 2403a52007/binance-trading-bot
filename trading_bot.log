@@ -1,0 +1,8 @@
+2026-05-18 16:03:18,925 - INFO - Request -> BTCUSDT BUY MARKET
+2026-05-18 16:03:19,689 - ERROR - APIError(code=-1021): Timestamp for this request was 1000ms ahead of the server's time.
+2026-05-18 16:05:06,624 - INFO - Request -> BTCUSDT BUY MARKET
+2026-05-18 16:05:08,309 - ERROR - APIError(code=-1021): Timestamp for this request was 1000ms ahead of the server's time.
+2026-05-18 16:10:01,648 - INFO - Request -> BTCUSDT BUY MARKET
+2026-05-18 16:10:02,333 - INFO - Response -> {'orderId': 13155849169, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'x-Cb7ytekJaab751eabe16c4f4be5765', 'price': '0.00', 'avgPrice': '0.00', 'origQty': '0.0010', 'executedQty': '0.0000', 'cumQty': '0.0000', 'cumQuote': '0.000000', 'timeInForce': 'GTC', 'type': 'MARKET', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'MARKET', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1779100802250}
+2026-05-18 16:11:47,640 - INFO - Request -> BTCUSDT SELL LIMIT
+2026-05-18 16:11:48,272 - INFO - Response -> {'orderId': 13155855441, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'x-Cb7ytekJ7d8a13a1ad301e68dae91d', 'price': '120000.00', 'avgPrice': '0.00', 'origQty': '0.0010', 'executedQty': '0.0000', 'cumQty': '0.0000', 'cumQuote': '0.000000', 'timeInForce': 'GTC', 'type': 'LIMIT', 'reduceOnly': False, 'closePosition': False, 'side': 'SELL', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'LIMIT', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1779100908198}
